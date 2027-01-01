@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1](https://github.com/jackra1n/Lurk/compare/1.4.0...1.4.1) (2027-01-01)
+
+
+### CI/CD
+
+* lint pr titles on pull_request ([#27](https://github.com/jackra1n/Lurk/issues/27)) ([b75e848](https://github.com/jackra1n/Lurk/commit/b75e848a2a1e37f8ad1e250f5b6b07fd99320db9))
+* update github actions to latest major versions ([67384e0](https://github.com/jackra1n/Lurk/commit/67384e090be2c1a1aebab7bb6c42d0fb8b4a0982))
+
 ## [1.4.0](https://github.com/jackra1n/Lurk/compare/1.3.0...1.4.0) (2026-11-02)
 
 
